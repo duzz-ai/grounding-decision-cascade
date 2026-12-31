@@ -1,0 +1,98 @@
+{
+  "default": {
+    "name": "default",
+    "image": {
+      "min_side": null,
+      "max_side": 1920,
+      "jpeg_quality": 82,
+      "max_images": null
+    },
+    "n_strips": 64,
+    "stage1_allow_tiled": true,
+    "stage2_mode": "overview",
+    "crop_scale": 1.0,
+    "s1_direct_thresh": 0.85,
+    "enable_peak_select": true,
+    "enable_rescue": true,
+    "present_rescue_thresh": 0.30,
+    "escalation_p_outside": 0.15
+  },
+  "models": [
+    {
+      "match": "gemini-decision",
+      "name": "gemini-decision",
+      "image": {
+        "min_side": null,
+        "max_side": null,
+        "jpeg_quality": 85,
+        "max_images": null
+      },
+      "n_strips": 64,
+      "stage1_allow_tiled": true,
+      "stage2_mode": "overview",
+      "crop_scale": 1.0,
+      "s1_direct_thresh": 0.85,
+      "enable_peak_select": true,
+      "enable_rescue": true,
+      "present_rescue_thresh": 0.30,
+      "escalation_p_outside": 0.15
+    },
+    {
+      "match": "typesafe/jev",
+      "name": "typesafe/jev",
+      "image": {
+        "min_side": 320,
+        "max_side": 1536,
+        "jpeg_quality": 82,
+        "max_images": null
+      },
+      "n_strips": 32,
+      "stage1_allow_tiled": true,
+      "stage2_mode": "overview",
+      "crop_scale": 1.0,
+      "s1_direct_thresh": 0.85,
+      "enable_peak_select": true,
+      "enable_rescue": true,
+      "present_rescue_thresh": 0.30,
+      "escalation_p_outside": 0.15
+    },
+    {
+      "match": "liquid/d1.3",
+      "name": "liquid/d1.3",
+      "image": {
+        "min_side": null,
+        "max_side": 1536,
+        "jpeg_quality": 82,
+        "max_images": null
+      },
+      "n_strips": 32,
+      "stage1_allow_tiled": false,
+      "stage2_mode": "single_crop",
+      "crop_scale": 1.35,
+      "s1_direct_thresh": 0.85,
+      "enable_peak_select": false,
+      "enable_rescue": false,
+      "present_rescue_thresh": 0.30,
+      "escalation_p_outside": 0.25
+    },
+    {
+      "match": "perplexity/pplx-decider",
+      "name": "perplexity/pplx-decider",
+      "image": {
+        "min_side": null,
+        "max_side": 1920,
+        "jpeg_quality": 82,
+        "max_images": null
+      },
+      "n_strips": 32,
+      "stage1_allow_tiled": false,
+      "stage2_mode": "single_crop",
+      "crop_scale": 1.50,
+      "s1_direct_thresh": 0.85,
+      "enable_peak_select": false,
+      "enable_rescue": false,
+      "present_rescue_thresh": 0.30,
+      "escalation_p_outside": 0.25
+    }
+  ]
+}
